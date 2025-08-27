@@ -1,0 +1,11 @@
+npm install @gsap/react
+npm install @react-google-maps/api
+npm install @tailwindcss/vite
+npm install axios
+npm install gsap
+npm install react
+npm install react-dom
+npm install react-router-dom
+npm install remixicon
+npm install socket.io-client
+npm install tailwindcss
